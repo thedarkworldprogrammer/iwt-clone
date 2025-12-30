@@ -1,0 +1,66 @@
+Act as a senior full-stack web developer.
+Generate a simple clone-style website using HTML, CSS, JavaScript, and PHP with a clean and professional UI.
+
+🔹 Project Requirements:
+
+Create a responsive authentication system with a hardcoded email and password.
+
+After successful login, redirect the user to a dashboard page.
+
+Protect the dashboard using PHP sessions (unauthorized users must be redirected to login).
+
+🔹 Hardcoded Login Credentials:
+
+Email: admin@example.com
+
+Password: admin123
+
+🔹 Pages to Create:
+
+index.html → Login page
+
+login.php → Login validation logic
+
+dashboard.php → Dashboard after login
+
+logout.php → Session destroy and redirect
+
+style.css → Clean, modern styling
+
+script.js → Client-side interactions
+
+🔹 Dashboard Functionalities (Add at least 5):
+
+User Profile Card – displays static admin information
+
+Theme Toggle (Light/Dark Mode) using JavaScript
+
+Dynamic Welcome Message (based on time of day)
+
+Statistics Section (hardcoded cards like Total Users, Revenue, Tasks)
+
+Logout Button – securely ends session
+
+🔹 Technical Guidelines:
+
+Use semantic HTML
+
+Write modular, well-commented code
+
+Follow separation of concerns
+
+Use CSS Flexbox/Grid for layout
+
+Use vanilla JavaScript only (no frameworks)
+
+Secure PHP logic using $_SESSION
+
+🔹 Output Format:
+
+Provide full code for each file
+
+Clearly label each file with comments
+
+Ensure code is ready to run on localhost (XAMPP/WAMP)
+
+The final result should look professional, minimal, and beginner-friendly, similar to a real-world admin panel clone.
